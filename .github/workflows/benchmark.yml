@@ -1,0 +1,14 @@
+name: Benchmark this PR
+on:
+  pull_request:
+    branches: [ main ]  # change to your default branch
+permissions:
+  pull-requests: write    # needed to post comments
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: MilesCranmerBot/AirspeedVelocity.jl@cf432f5c4db6f28c8b46d261d25238762e2fb2ed
+        with:
+          julia-version: '1'
